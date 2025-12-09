@@ -1,0 +1,37 @@
+/* hero.css */
+.hero-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fdf2f8; /* Light pink */
+  padding: 1rem;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.hero-subtitle {
+  color: #db2777;
+}
+
+.hero-button {
+  padding: 1rem 3rem;
+  background-color: #000000;
+  color: white;
+  font-size: 1.125rem;
+  font-weight: 500;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-button:hover {
+  background-color: #111827;
+}
